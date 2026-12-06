@@ -1,0 +1,23 @@
+javascript
+- synchronous    (default behaviour)
+-single threaded
+
+
+execution context- executes one line of code at a time
+-console.log(1)
+-console.log(2)
+
+each operation waits for last one to complete before execution
+
+
+Blocking code vs Non blocking code
+
+Block the flow of the program - read file sync
+Non-blocking code- doesn't block execution(read file async)
+
+
+
+
+
+
+

@@ -5,7 +5,7 @@ buttons.forEach(function(button){
     button.addEventListener('click', function(e){
         if(e.target.id==='grey'){
             body.style.backgroundColor=e.target.id
-            h1.style.color="white";
+           
             
         }
 
